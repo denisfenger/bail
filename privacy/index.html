@@ -18,7 +18,7 @@
     <a class="brand" href="../" aria-label="Bail home"><img src="../assets/mark.svg" alt="" width="40" height="40"><span class="word">Bail</span></a>
     <p class="eyebrow">Legal</p>
     <h1>Privacy policy</h1>
-    <p class="stamp">Last updated 21 November 2026.</p>
+    <p class="stamp">Last updated 30 November 2026.</p>
   </div>
 </header>
 
@@ -35,6 +35,7 @@
           <li><strong>What you lock up stays on your iPhone.</strong> Apple gives Bail anonymous tokens, not a list of your apps or websites.</li>
           <li><strong>Your sentences and rap sheet stay there too.</strong> We never receive them.</li>
           <li><strong>Notifications are local.</strong> There is no push server.</li>
+          <li><strong>Purchases run through Apple.</strong> RevenueCat keeps the purchase record under a random id, without your name, email or Apple ID.</li>
         </ul>
       </div>
 
@@ -55,6 +56,21 @@
       <h2>Notifications</h2>
       <p>Bail's three notifications, one when you tap Ask for parole on a locked app, one when your apps are free again and one when a limit has 5 minutes left, are scheduled on your iPhone. No push server is involved, and no notification token is sent anywhere.</p>
 
+      <h2>Bail Pro: Apple charges, RevenueCat keeps the receipt</h2>
+      <p>Bail Pro is an in-app purchase through your Apple account: a yearly subscription or a one-time purchase. Apple processes the payment, and we never see your payment details. To know whether Bail Pro is on, and to record and check purchases, Bail uses RevenueCat, Inc. (USA) as our processor.</p>
+      <ul>
+        <li><strong>When Bail starts,</strong> it asks RevenueCat whether Bail Pro is on. That question carries a random id created in the app and the technical data that comes with it: the app and iOS version, the country of your App Store, the identifier iOS gives our apps on your iPhone and, as with any request, your IP address.</li>
+        <li><strong>When you buy,</strong> RevenueCat receives the purchase record: product, price, currency, time, Apple's transaction ids and, for the subscription, when it renews or ends.</li>
+        <li><strong>Never:</strong> your name, your email, your Apple ID, or anything about what you lock up.</li>
+      </ul>
+      <p>Transfers to RevenueCat are safeguarded by EU standard contractual clauses. Legal basis: performance of the purchase contract (art. 6(1)(b) GDPR) and, before a purchase, our legitimate interest in knowing whether Bail Pro is on (art. 6(1)(f) GDPR). RevenueCat's privacy policy is at <a href="https://www.revenuecat.com/privacy" rel="noopener">revenuecat.com/privacy</a>.</p>
+
+      <h2>Refund requests</h2>
+      <p>Refunds go through Apple. When you ask Apple for one, Apple may ask us about the purchase. With the consent you give when you start using Bail, RevenueCat answers for us with purchase-related information, for example how long you have had Bail Pro and what you bought and had refunded before. Apple decides. Legal basis: your consent (art. 6(1)(a) GDPR). You can withdraw it at any time by email, for future requests.</p>
+
+      <h2>Apple Ads</h2>
+      <p>If you install Bail from an ad on the App Store, Apple's AdServices framework can tell RevenueCat which campaign it came from. For that, Bail passes RevenueCat the attribution token iOS provides. It needs no tracking permission and uses no advertising identifier. RevenueCat stores the campaign with the random id, so we can see which ads work. Legal basis: our legitimate interest in measuring our own ads (art. 6(1)(f) GDPR).</p>
+
       <h2>What we do not do</h2>
       <p>Bail shows no ads, contains no advertising, analytics or tracking SDKs, and sells no data. There are no accounts, so there is no profile of you on our side.</p>
 
@@ -69,7 +85,7 @@
 
       <h2>Your rights</h2>
       <p>Under the GDPR you have the right to access, rectify and erase your personal data, to restrict its processing, to data portability and to object (art. 15 to 21 GDPR). You can also complain to a data protection supervisory authority.</p>
-      <p>In practice, Bail keeps your data on your iPhone, where you hold the delete key. Deleting Bail removes its data, except the escape markers in the Keychain, which iOS keeps for a reinstall. Erasing the iPhone removes those too.</p>
+      <p>In practice, Bail keeps your data on your iPhone, where you hold the delete key. Deleting Bail removes its data, except the escape markers in the Keychain, which iOS keeps for a reinstall. Erasing the iPhone removes those too. For the purchase record at RevenueCat, email us and we will have it deleted.</p>
 
       <h2>Changes</h2>
       <p>If Bail ever changes what it processes, this policy changes before that version ships, and the date above changes with it.</p>
